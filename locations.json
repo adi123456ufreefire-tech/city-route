@@ -1,0 +1,29 @@
+
+{
+  "locations": [
+    "Pune",
+    "Shivajinagar",
+    "Kothrud",
+    "Swargate",
+    "Hadapsar",
+    "Hinjawadi",
+    "Wakad",
+    "Baner",
+    "Pimpri",
+    "Lonavala"
+  ],
+  "roads": [
+    ["Pune", "Shivajinagar", 3, 10],
+    ["Pune", "Swargate", 5, 15],
+    ["Shivajinagar", "Kothrud", 6, 18],
+    ["Shivajinagar", "Baner", 7, 20],
+    ["Kothrud", "Baner", 5, 15],
+    ["Swargate", "Hadapsar", 8, 22],
+    ["Hadapsar", "Pune", 7, 20],
+    ["Baner", "Wakad", 6, 15],
+    ["Wakad", "Hinjawadi", 5, 12],
+    ["Wakad", "Pimpri", 9, 25],
+    ["Pimpri", "Lonavala", 55, 75],
+    ["Hinjawadi", "Lonavala", 60, 80]
+  ]
+}
